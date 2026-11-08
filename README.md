@@ -512,7 +512,6 @@ See [LICENSE.md][📄license] for the official copyright notice.
 - Copyright (c) 2012 osheroff
 - Copyright (c) 2013 Jason Waldrip
 - Copyright (c) 2013 Marc Ignacio
-- Copyright (c) 2013 Phill Baker
 - Copyright (c) 2013 sanemat
 - Copyright (c) 2014 Juan González
 - Copyright (c) 2015 akihiro17
