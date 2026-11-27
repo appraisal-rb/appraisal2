@@ -1,13 +1,4 @@
 {
-  "- code and tests (2)\n- dependencies (2)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        30,
-        58
-      ]
-    }
-  ],
   "- gem: activesupport\ndirect: appraisal2.gemspec": [
     {
       "file": ".structuredmerge/kettle-jem.yml",
@@ -60,7 +51,7 @@
       "file": "Appraisals",
       "lines": [
         55,
-        122
+        133
       ]
     }
   ],
