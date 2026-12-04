@@ -6,7 +6,7 @@
 # kettle-jem will then preserve content between those markers across template runs.
 # kettle-jem:unfreeze
 
-# appraisal2 Rakefile v7.1.45 - 2026-11-30
+# appraisal2 Rakefile v7.1.45 - 2026-12-03
 # Ruby 2.3 (Safe Navigation) or higher required
 #
 # See LICENSE.md for license information.
@@ -68,7 +68,7 @@ end
 # name `docs` as an up-to-date file task, so `rake docs` exits 0 having
 # regenerated nothing.
 desc "Generate YARD documentation"
-task :docs => "yard"
+task docs: "yard"
 
 # simplecov:disable
 ### MONOREPO FAMILY TASKS
@@ -136,27 +136,6 @@ rescue LoadError
   warn("NOTE: kettle-dev isn't installed, or is disabled for #{RUBY_VERSION} in the current environment")
 end
 
-### DUPLICATE DRIFT TASKS
-begin
-  require "kettle/drift"
-  Kettle::Drift.install_tasks
-rescue LoadError
-  desc("(stub) kettle:drift:check is unavailable")
-  task("kettle:drift:check") do
-    warn("NOTE: kettle-drift isn't installed, or is disabled for #{RUBY_VERSION} in the current environment")
-  end
-  desc("(stub) kettle:drift:update is unavailable")
-  task("kettle:drift:update") do
-    warn("NOTE: kettle-drift isn't installed, or is disabled for #{RUBY_VERSION} in the current environment")
-  end
-  desc("(stub) kettle:drift:force_update is unavailable")
-  task("kettle:drift:force_update") do
-    warn("NOTE: kettle-drift isn't installed, or is disabled for #{RUBY_VERSION} in the current environment")
-  end
-  desc("(stub) kettle:drift is unavailable")
-  task("kettle:drift" => "kettle:drift:update")
-end
-
 ### TEMPLATING TASKS
 # These tasks are installed for the `kettle-jem` executable. Run full templating
 # through `kettle-jem install`; use `kettle-jem template --only PATH` only for
@@ -178,6 +157,20 @@ if kettle_jem_selftest_unavailable_note
   desc("(stub) kettle:jem:selftest is unavailable")
   task("kettle:jem:selftest") do
     warn(kettle_jem_selftest_unavailable_note)
+  end
+end
+
+### PERFORMANCE TASKS
+# Duel's performance regression guards: rake duel compares this tree with
+# the main branch (see .duel.rb and duel/). Duel requires Ruby 3.4 or
+# later, so older Rubies get a stub task.
+begin
+  require "duel/rake_task"
+  Duel::RakeTask.new
+rescue LoadError
+  desc("(stub) duel is unavailable")
+  task("duel") do
+    warn("NOTE: duel isn't installed, or is disabled for #{RUBY_VERSION} in the current environment")
   end
 end
 
