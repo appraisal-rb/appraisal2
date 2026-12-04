@@ -10,7 +10,7 @@ GIT
 PATH
   remote: .
   specs:
-    appraisal2 (3.2.6)
+    appraisal2 (3.2.7)
       bundler (>= 1.17.3)
       rake (>= 10)
       thor (>= 0.14)
@@ -708,7 +708,7 @@ CHECKSUMS
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
   anonymous_loader (0.1.5) sha256=c96a4a1b5f49f320037fae63e931ac15b3823686e4f0ee6f24f75a0ade4227cb
   ansi (1.6.1) sha256=0465a830a375a15f513096d7bbc1ff9fd49e5db94b6c598e5c25e63d1f3e55a9
-  appraisal2 (3.2.6)
+  appraisal2 (3.2.7)
   appraisal2-rubocop (1.0.5) sha256=91db38e8585dc2b07491eee6c288764511a6c6a0a5d06c339c91ab6a4164bea8
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
   ast-crispr (7.1.22) sha256=aa4c6f227ef618934a8a12618135fd4d9a50e0766607f61b8cbf4af1f4f477de
