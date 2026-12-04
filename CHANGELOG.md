@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [3.2.7] - 2026-12-04
+
+- TAG: [v3.2.7][3.2.7t]
+- COVERAGE: 91.00% -- 940/1033 lines in 29 files
+- BRANCH COVERAGE: 79.07% -- 204/258 branches in 29 files
+- 43.78% documented
+
+### Added
+
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
   Perf workflow compares each pull request, each push to main, and, on a
   schedule, the last release, and `rake duel` compares local changes, with
@@ -47,17 +66,11 @@ Please file a bug if you notice a violation of semantic versioning.
   Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
   (with `fail-fast: false` and `Jitujoshi71/soft-fail`) so macOS runner starvation does not turn the Current MRI badge red.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [3.2.6] - 2026-10-21
 
@@ -728,7 +741,9 @@ Please file a bug if you notice a violation of semantic versioning.
   - code coverage tracked with Coveralls, QLTY.sh, and the kettle-soup-cover gem
   - other minor fixes and improvements
 
-[Unreleased]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.6...HEAD
+[Unreleased]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.7...HEAD
+[3.2.7]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.6...v3.2.7
+[3.2.7t]: https://github.com/appraisal-rb/appraisal2/releases/tag/v3.2.7
 [3.2.6]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.5...v3.2.6
 [3.2.6t]: https://github.com/appraisal-rb/appraisal2/releases/tag/v3.2.6
 [3.2.5]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.4...v3.2.5
