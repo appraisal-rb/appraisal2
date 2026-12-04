@@ -10,15 +10,6 @@
       ]
     }
   ],
-  "- ruby: \"ruby\"\nappraisal: \"current\"": [
-    {
-      "file": ".github/workflows/current.yml",
-      "lines": [
-        41,
-        47
-      ]
-    }
-  ],
   "// Use 'forwardPorts' to make a list of ports inside the container available locally.\n// \"forwardPorts\": [],": [
     {
       "file": ".devcontainer/devcontainer.json",
@@ -55,15 +46,6 @@
       ]
     }
   ],
-  "exec_cmd: \"kettle-test --example-status-log .rspec_status\"\nrubygems: latest": [
-    {
-      "file": ".github/workflows/current.yml",
-      "lines": [
-        44,
-        50
-      ]
-    }
-  ],
   "modular: gemfiles/modular/ruby_1_8.gemfile\naction: keep_both": [
     {
       "file": ".structuredmerge/kettle-jem.yml",
@@ -75,19 +57,19 @@
   ],
   "out != \"\" { print > out }\n' \"$bundle\"": [
     {
-      "file": ".github/workflows/current.yml",
+      "file": ".github/workflows/platforms.yml",
       "lines": [
-        95,
-        124
+        91,
+        120
       ]
     }
   ],
   "subject=\"$(openssl x509 -in \"$file\" -noout -subject 2>/dev/null || true)\"\nif [ -n \"$subject\" ] && matches \"$subject\"; then": [
     {
-      "file": ".github/workflows/current.yml",
+      "file": ".github/workflows/platforms.yml",
       "lines": [
-        103,
-        127
+        99,
+        123
       ]
     }
   ]

@@ -300,14 +300,6 @@ We welcome both individual and corporate sponsors! We also offer a
 wide array of funding channels to account for your preferences.
 Currently, [Open Collective][🖇osc] is our preferred funding platform.
 
-### Corporate Sponsorship
-
-<!-- kettle-sponsors:cards:start -->
-<!-- kettle-sponsors:cards:end -->
-
-**If you're working in a company that's making significant use of appraisal-rb tools we'd
-appreciate it if you suggest to your company to become a appraisal-rb sponsor.**
-
 ### Individual Support
 
 You can support the development of appraisal-rb tools via
@@ -318,7 +310,7 @@ and [PayPal][🖇paypal].
 
 ### Open Collective for Individuals
 
-Support us with a monthly donation and help us continue our activities. [[Become a backer](https://opencollective.com/ruby-oauth#backer)]
+Support us with a monthly donation and help us continue our activities. [[Become a backer](https://opencollective.com/appraisal-rb#backer)]
 
 NOTE: [kettle-readme-backers][kettle-readme-backers] updates this list every day, automatically.
 
@@ -328,7 +320,7 @@ No backers yet. Be the first!
 
 ### Open Collective for Organizations
 
-Become a sponsor and get your logo on our README on GitHub with a link to your site. [[Become a sponsor](https://opencollective.com/ruby-oauth#sponsor)]
+Become a sponsor and get your logo on our README on GitHub with a link to your site. [[Become a sponsor](https://opencollective.com/appraisal-rb#sponsor)]
 
 NOTE: [kettle-readme-backers][kettle-readme-backers] updates this list every day, automatically.
 
@@ -352,6 +344,14 @@ To join the community or get help, use the RubyForum or Discord. You can send su
 
 [![Ruby Users Forum][✉️ruby-forum-img]][✉️ruby-forum] [![Live Chat on Discord][✉️discord-invite-img-ftb]][✉️discord-invite]
 
+## 🏢 Corporate Sponsorship
+
+<!-- kettle-sponsors:cards:start -->
+<!-- kettle-sponsors:cards:end -->
+
+**If you're working in a company that's making significant use of appraisal-rb tools we'd
+appreciate it if you suggest to your company to become a appraisal-rb sponsor.**
+
 ## 💡 Info you can shake a stick at
 
 | Tokens to Remember | [![Gem name][⛳️name-img]][⛳️gem-name] [![Gem namespace][⛳️namespace-img]][⛳️gem-namespace] |
@@ -365,7 +365,7 @@ To join the community or get help, use the RubyForum or Discord. You can send su
 | Support & Community | [![Join Me on Daily.dev's RubyFriends][✉️ruby-friends-img]][✉️ruby-friends] [![Get help from RubyForum][✉️ruby-forum-img]][✉️ruby-forum] [![Live Chat on Discord][✉️discord-invite-img-ftb]][✉️discord-invite] [![Get help from me on Upwork][👨🏼‍🏫expsup-upwork-img]][👨🏼‍🏫expsup-upwork] [![Get help from me on Codementor][👨🏼‍🏫expsup-codementor-img]][👨🏼‍🏫expsup-codementor] |
 | Source | [![Source on GitLab.com][📜src-gl-img]][📜src-gl] [![Source on CodeBerg.org][📜src-cb-img]][📜src-cb] [![Source on GitHub.com][📜src-gh-img]][📜src-gh] [![The best SHA: dQw4w9WgXcQ!][🧮kloc-img]][🧮kloc] |
 | Documentation | [![Current release on RubyDoc.info][📜docs-cr-rd-img]][🚎yard-current] [![YARD on Galtzo.com][📜docs-head-rd-img]][🚎yard-head] [![Maintainer Blog][🚂maint-blog-img]][🚂maint-blog] [![GitLab Wiki][📜gl-wiki-img]][📜gl-wiki] [![GitHub Wiki][📜gh-wiki-img]][📜gh-wiki] |
-| Compliance | [![License: MIT][📄license-img]][📄license] [![Apache license compatibility: Category A][📄license-compat-img]][📄license-compat] [![📄ilo-declaration-img]][📄ilo-declaration] [![Security Policy][🔐security-img]][🔐security] [![Contributor Covenant 2.1][🪇conduct-img]][🪇conduct] [![SemVer 2.0.0][📌semver-img]][📌semver] |
+| Compliance | [![License: MIT][📄license-img]][📄license] [![Apache license compatibility: Category A][📄license-compat-img]][📄license-compat] [![📄ilo-declaration-img]][📄ilo-declaration] [![Security Policy][🔐security-img]][🔐security] [![Contributor Covenant 3.0][🪇conduct-img]][🪇conduct] [![SemVer 2.0.0][📌semver-img]][📌semver] |
 | Style | [![Enforced Code Style Linter][💎rlts-img]][💎rlts] [![Keep-A-Changelog 1.0.0][📗keep-changelog-img]][📗keep-changelog] [![Gitmoji Commits][📌gitmoji-img]][📌gitmoji] [![Compatibility appraised by: appraisal2][💎appraisal2-img]][💎appraisal2] |
 | Maintainer 🎖️ | [![Follow Me on LinkedIn][💖🖇linkedin-img]][💖🖇linkedin] [![Follow Me on Ruby.Social][💖🐘ruby-mast-img]][💖🐘ruby-mast] [![Follow Me on Bluesky][💖🦋bluesky-img]][💖🦋bluesky] [![Contact Maintainer][🚂maint-contact-img]][🚂maint-contact] [![My technical writing][💖💁🏼‍♂️devto-img]][💖💁🏼‍♂️devto] |
 | `...` 💖 | [![Find Me on WellFound:][💖✌️wellfound-img]][💖✌️wellfound] [![Find Me on CrunchBase][💖💲crunchbase-img]][💖💲crunchbase] [![My LinkTree][💖🌳linktree-img]][💖🌳linktree] [![More About Me][💖💁🏼‍♂️aboutme-img]][💖💁🏼‍♂️aboutme] [🧊][💖🧊berg] [🐙][💖🐙hub] [🛖][💖🛖hut] [🧪][💖🧪lab] |
@@ -420,10 +420,6 @@ I've summarized my thoughts in [this blog post](https://dev.to/galtzo/hostile-ta
 
 ### Enterprise Support
 
-[![Lifted through Tidelift](https://tidelift.com/badges/package/rubygems/appraisal2)][🏙️entsup-tidelift-sonar]
-
-Lifted through Tidelift, part of [Sonar][🏙️entsup-tidelift-sonar].
-
 For enterprise support from the maintainer, use [Upwork][👨🏼‍🏫expsup-upwork] or [CodeMentor][👨🏼‍🏫expsup-codementor].
 
 Other support channels:
@@ -443,6 +439,8 @@ check [issues][🤝gh-issues] or [PRs][🤝gh-pulls], or use the gem and think a
 We [![Keep A Changelog][📗keep-changelog-img]][📗keep-changelog] so if you make changes, remember to update it.
 
 See [CONTRIBUTING.md][🤝contributing] for more detailed instructions.
+
+Want to contribute with AI coding agents? This project is developed with [Cloudroom][🖇cloudroom] and ships an `AGENTS.md` with repo conventions so agents can jump straight in. Signing up with [my referral link][🖇cloudroom] also supports ongoing maintenance at no extra cost to you.
 
 ### 🚀 Release Instructions
 
@@ -464,7 +462,7 @@ See [CONTRIBUTING.md][🤝contributing].
 ### 🪇 Code of Conduct
 
 Everyone interacting with this project's codebases, issue trackers,
-chat rooms and mailing lists agrees to follow the [![Contributor Covenant 2.1][🪇conduct-img]][🪇conduct].
+chat rooms and mailing lists agrees to follow the [![Contributor Covenant 3.0][🪇conduct-img]][🪇conduct].
 
 ## 🌈 Contributors
 
@@ -512,41 +510,76 @@ See [LICENSE.md][📄license] for the official copyright notice.
 <details markdown="1">
 <summary>Copyright holders</summary>
 
-- Copyright (c) 2010-2011 Joe Ferris
+- Copyright (c) 2010-2012 Joe Ferris
 - Copyright (c) 2011 Dan Croak
 - Copyright (c) 2011-2012 Gabe Berke-Williams
+- Copyright (c) 2011 Harold Giménez
 - Copyright (c) 2011 Joseph Anthony Pasquale Holsten
+- Copyright (c) 2011 Josh Nichols
+- Copyright (c) 2011 Matt Griffin
+- Copyright (c) 2011-2013 Mike Burns
 - Copyright (c) 2011 Nick Quaranto
-- Copyright (c) 2011, 2013-2016 Prem Sichanugrist
+- Copyright (c) 2011-2016 Prem Sichanugrist
+- Copyright (c) 2012-2013 Adarsh Pandit
+- Copyright (c) 2012 Andy Delcambre and Rafael Mendonça França
+- Copyright (c) 2012 Brian Cardarella
 - Copyright (c) 2012 Gregory Ostermayr
+- Copyright (c) 2012, 2014 grosser
+- Copyright (c) 2012 Kate Gengler
 - Copyright (c) 2012 osheroff
+- Copyright (c) 2012 Ryan Bigg
+- Copyright (c) 2013 Benjamin Fleischer
+- Copyright (c) 2013 Bryan Ricker
 - Copyright (c) 2013 Jason Waldrip
+- Copyright (c) 2013 Kenichi Kamiya
 - Copyright (c) 2013 Marc Ignacio
+- Copyright (c) 2013 Phill Baker
+- Copyright (c) 2013 Ryunosuke SATO
 - Copyright (c) 2013 sanemat
 - Copyright (c) 2014 Juan González
+- Copyright (c) 2014 Oliver Klee
+- Copyright (c) 2014 Pat Allan
 - Copyright (c) 2015 akihiro17
+- Copyright (c) 2015 Dray Lacy
+- Copyright (c) 2015 Elia Schito
 - Copyright (c) 2015 Elliot Winkler
+- Copyright (c) 2015 Jon de Andres
 - Copyright (c) 2015 M.Shibuya
+- Copyright (c) 2015 PikachuEXE
 - Copyright (c) 2015 Vlad Bokov
+- Copyright (c) 2016 brenes
 - Copyright (c) 2016 Geoff Massanek
 - Copyright (c) 2016 Ian Fosbery
+- Copyright (c) 2016 Richard Schneeman
 - Copyright (c) 2016 Teo Ljungberg
+- Copyright (c) 2017 Ari Pollak
 - Copyright (c) 2017 Brad Gessler
+- Copyright (c) 2017 naofumi-fujii
 - Copyright (c) 2017 Oli Peate
+- Copyright (c) 2017 Omer Katz
 - Copyright (c) 2017, 2025-2026 Peter H. Boling
+- Copyright (c) 2017 Tyson Gach
 - Copyright (c) 2018 Antonis Berkakis
+- Copyright (c) 2018 Ivan Kuchin
 - Copyright (c) 2018 Jared Beck
-- Copyright (c) 2018, 2020, 2023-2024 Nick Charlton
+- Copyright (c) 2018, 2020-2021, 2023-2024 Nick Charlton
+- Copyright (c) 2018 Nicolas Leger
 - Copyright (c) 2020 Brian Hawley
-- Copyright (c) 2020 David Rodríguez
+- Copyright (c) 2020, 2023-2024 David Rodríguez
 - Copyright (c) 2020 James Ebentier
+- Copyright (c) 2021 Geremia Taglialatela
+- Copyright (c) 2021 Marco Costa
 - Copyright (c) 2021, 2024 Nicolas Rodriguez
 - Copyright (c) 2022 André Arko
 - Copyright (c) 2022, 2024 Joe Sharp
 - Copyright (c) 2023 aymeric-ledorze
+- Copyright (c) 2023 Dmytro Shteflyuk
 - Copyright (c) 2023 Kyle Fazzari
+- Copyright (c) 2024 Joakim Antman
+- Copyright (c) 2024 Neil Carvalho
 - Copyright (c) 2024 Sebastian Cohnen
 - Copyright (c) 2024 Yevhenii Ponomarenko
+- Copyright (c) 2025 Annibelle Boling
 - Copyright (c) 2026 Bob McKinven
 - Copyright (c) 2026 Richard Kramer
 
@@ -558,24 +591,29 @@ Many parts of this project are actively managed by a [kettle-jem](https://github
 
 If this project helps you, please consider supporting the maintainer. This is not gated on the project's license; it appears in every README:
 
-[![Sponsor ruby-oauth/appraisal2 on Open Source Collective][🖇osc-all-bottom-img]][🖇osc] 💌 [![Sponsor me on GitHub Sponsors][🖇sponsor-bottom-img]][🖇sponsor] 💌 [![Sponsor me on Liberapay][⛳liberapay-bottom-img]][⛳liberapay] 💌 [![Donate on PayPal][🖇paypal-bottom-img]][🖇paypal] 💌 [![Buy me a coffee][🖇buyme-small-img]][🖇buyme] 💌 [![Donate at ko-fi.com][🖇kofi-img]][🖇kofi]
+[![Sponsor appraisal-rb/appraisal2 on Open Source Collective][🖇osc-all-bottom-img]][🖇osc] 💌 [![Sponsor me on GitHub Sponsors][🖇sponsor-bottom-img]][🖇sponsor] 💌 [![Sponsor me on Liberapay][⛳liberapay-bottom-img]][⛳liberapay] 💌 [![Donate on PayPal][🖇paypal-bottom-img]][🖇paypal] 💌 [![Buy me a coffee][🖇buyme-small-img]][🖇buyme] 💌 [![Donate at ko-fi.com][🖇kofi-img]][🖇kofi]
+
+I use [Cloudroom][🖇cloudroom], an agentic AI coding environment, every day. It's the first AI product that made me say "shut up and take my money."
+If you sign up with [my referral link][🖇cloudroom], I receive a share of your subscription for as long as you stay subscribed, at no extra cost to you.
+
+[🖇cloudroom]: https://go.cloudroom.dev/u9f53f181a
 
 Thanks for RTFM. ☺️
 
 [⛳liberapay-img]: https://img.shields.io/liberapay/goal/pboling.svg?logo=liberapay&color=a51611&style=flat
 [⛳liberapay-bottom-img]: https://img.shields.io/liberapay/goal/pboling.svg?style=for-the-badge&logo=liberapay&color=a51611
 [⛳liberapay]: https://liberapay.com/pboling/donate
-[🖇osc-all-img]: https://img.shields.io/opencollective/all/ruby-oauth
-[🖇osc-sponsors-img]: https://img.shields.io/opencollective/sponsors/ruby-oauth
-[🖇osc-backers-img]: https://img.shields.io/opencollective/backers/ruby-oauth
-[🖇osc-backers]: https://opencollective.com/ruby-oauth#backer
-[🖇osc-backers-i]: https://opencollective.com/ruby-oauth/backers/badge.svg?style=flat
-[🖇osc-sponsors]: https://opencollective.com/ruby-oauth#sponsor
-[🖇osc-sponsors-i]: https://opencollective.com/ruby-oauth/sponsors/badge.svg?style=flat
-[🖇osc-all-bottom-img]: https://img.shields.io/opencollective/all/ruby-oauth?style=for-the-badge
-[🖇osc-sponsors-bottom-img]: https://img.shields.io/opencollective/sponsors/ruby-oauth?style=for-the-badge
-[🖇osc-backers-bottom-img]: https://img.shields.io/opencollective/backers/ruby-oauth?style=for-the-badge
-[🖇osc]: https://opencollective.com/ruby-oauth
+[🖇osc-all-img]: https://img.shields.io/opencollective/all/appraisal-rb
+[🖇osc-sponsors-img]: https://img.shields.io/opencollective/sponsors/appraisal-rb
+[🖇osc-backers-img]: https://img.shields.io/opencollective/backers/appraisal-rb
+[🖇osc-backers]: https://opencollective.com/appraisal-rb#backer
+[🖇osc-backers-i]: https://opencollective.com/appraisal-rb/backers/badge.svg?style=flat
+[🖇osc-sponsors]: https://opencollective.com/appraisal-rb#sponsor
+[🖇osc-sponsors-i]: https://opencollective.com/appraisal-rb/sponsors/badge.svg?style=flat
+[🖇osc-all-bottom-img]: https://img.shields.io/opencollective/all/appraisal-rb?style=for-the-badge
+[🖇osc-sponsors-bottom-img]: https://img.shields.io/opencollective/sponsors/appraisal-rb?style=for-the-badge
+[🖇osc-backers-bottom-img]: https://img.shields.io/opencollective/backers/appraisal-rb?style=for-the-badge
+[🖇osc]: https://opencollective.com/appraisal-rb
 [🖇sponsor-img]: https://img.shields.io/badge/Sponsor_Me!-pboling.svg?style=social&logo=github
 [🖇sponsor-bottom-img]: https://img.shields.io/badge/Sponsor_Me!-pboling-blue?style=for-the-badge&logo=github
 [🖇sponsor]: https://github.com/sponsors/pboling
@@ -628,7 +666,6 @@ Thanks for RTFM. ☺️
 [💖🐙hub]: https://github.org/pboling
 [💖🛖hut]: https://sr.ht/~galtzo/
 [💖🧪lab]: https://gitlab.com/pboling
-[🏙️entsup-tidelift-sonar]: https://blog.tidelift.com/tidelift-joins-sonar
 [👨🏼‍🏫expsup-upwork]: https://www.upwork.com/freelancers/~014942e9b056abdf86?mp_source=share
 [👨🏼‍🏫expsup-upwork-img]: https://img.shields.io/badge/UpWork-13544E?style=for-the-badge&logo=Upwork&logoColor=white
 [👨🏼‍🏫expsup-codementor]: https://www.codementor.io/peterboling?utm_source=github&utm_medium=button&utm_term=peterboling&utm_campaign=github
@@ -726,7 +763,7 @@ Thanks for RTFM. ☺️
 [🖐contributors-img]: https://contrib.rocks/image?repo=appraisal-rb/appraisal2
 [🚎contributors-gl]: https://gitlab.com/appraisal-rb/appraisal2/-/graphs/main
 [🪇conduct]: https://github.com/appraisal-rb/appraisal2/blob/main/CODE_OF_CONDUCT.md
-[🪇conduct-img]: https://img.shields.io/badge/Contributor_Covenant-2.1-259D6C.svg
+[🪇conduct-img]: https://img.shields.io/badge/Contributor_Covenant-3.0-259D6C.svg
 [📌pvc]: http://guides.rubygems.org/patterns/#pessimistic-version-constraint
 [📌semver]: https://semver.org/spec/v2.0.0.html
 [📌semver-img]: https://img.shields.io/badge/semver-2.0.0-259D6C.svg?style=flat
@@ -770,5 +807,5 @@ Thanks for RTFM. ☺️
 | Homepage | https://github.com/appraisal-rb/appraisal2 |
 | Source | https://github.com/appraisal-rb/appraisal2 |
 | License | `MIT` |
-| Funding | https://github.com/sponsors/pboling, https://ko-fi.com/pboling, https://liberapay.com/pboling/donate, https://opencollective.com/appraisal-rb, https://opencollective.com/ruby-oauth, https://thanks.dev/u/gh/pboling, https://www.buymeacoffee.com/pboling |
+| Funding | https://github.com/sponsors/pboling, https://ko-fi.com/pboling, https://liberapay.com/pboling/donate, https://opencollective.com/appraisal-rb, https://thanks.dev/u/gh/pboling, https://www.buymeacoffee.com/pboling |
 <!-- kettle-jem:metadata:end -->

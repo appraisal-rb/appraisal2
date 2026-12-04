@@ -16,7 +16,7 @@ Duel.configure do |c|
   # Compare a change to the Perf workflow too, which decides how the code
   # is measured. (Duel already watches lib/, ext/, the benchmarks, this
   # file, and the version files.)
-  c.watch += %w[.github/workflows/perf.yml]
+  c.watch += [".github/workflows/perf.yml"]
 
   # When the workflow comments on a pull request with the report: :always,
   # :results (passed or failed), :failures (failed, or couldn't compare),

@@ -7,41 +7,75 @@ Choose the option that best fits your use case:
 
 ## Copyright Notice
 
-- Copyright (c) 2010-2011 Joe Ferris
+- Copyright (c) 2010-2012 Joe Ferris
 - Copyright (c) 2011 Dan Croak
 - Copyright (c) 2011-2012 Gabe Berke-Williams
+- Copyright (c) 2011 Harold Giménez
 - Copyright (c) 2011 Joseph Anthony Pasquale Holsten
+- Copyright (c) 2011 Josh Nichols
+- Copyright (c) 2011 Matt Griffin
+- Copyright (c) 2011-2013 Mike Burns
 - Copyright (c) 2011 Nick Quaranto
-- Copyright (c) 2011, 2013-2016 Prem Sichanugrist
+- Copyright (c) 2011-2016 Prem Sichanugrist
+- Copyright (c) 2012-2013 Adarsh Pandit
+- Copyright (c) 2012 Andy Delcambre and Rafael Mendonça França
+- Copyright (c) 2012 Brian Cardarella
 - Copyright (c) 2012 Gregory Ostermayr
+- Copyright (c) 2012, 2014 grosser
+- Copyright (c) 2012 Kate Gengler
 - Copyright (c) 2012 osheroff
+- Copyright (c) 2012 Ryan Bigg
+- Copyright (c) 2013 Benjamin Fleischer
+- Copyright (c) 2013 Bryan Ricker
 - Copyright (c) 2013 Jason Waldrip
+- Copyright (c) 2013 Kenichi Kamiya
 - Copyright (c) 2013 Marc Ignacio
 - Copyright (c) 2013 Phill Baker
+- Copyright (c) 2013 Ryunosuke SATO
 - Copyright (c) 2013 sanemat
 - Copyright (c) 2014 Juan González
+- Copyright (c) 2014 Oliver Klee
+- Copyright (c) 2014 Pat Allan
 - Copyright (c) 2015 akihiro17
+- Copyright (c) 2015 Dray Lacy
+- Copyright (c) 2015 Elia Schito
 - Copyright (c) 2015 Elliot Winkler
+- Copyright (c) 2015 Jon de Andres
 - Copyright (c) 2015 M.Shibuya
+- Copyright (c) 2015 PikachuEXE
 - Copyright (c) 2015 Vlad Bokov
+- Copyright (c) 2016 brenes
 - Copyright (c) 2016 Geoff Massanek
 - Copyright (c) 2016 Ian Fosbery
+- Copyright (c) 2016 Richard Schneeman
 - Copyright (c) 2016 Teo Ljungberg
+- Copyright (c) 2017 Ari Pollak
 - Copyright (c) 2017 Brad Gessler
+- Copyright (c) 2017 naofumi-fujii
 - Copyright (c) 2017 Oli Peate
+- Copyright (c) 2017 Omer Katz
 - Copyright (c) 2017, 2025-2026 Peter H. Boling
+- Copyright (c) 2017 Tyson Gach
 - Copyright (c) 2018 Antonis Berkakis
+- Copyright (c) 2018 Ivan Kuchin
 - Copyright (c) 2018 Jared Beck
-- Copyright (c) 2018, 2020, 2023-2024 Nick Charlton
+- Copyright (c) 2018, 2020-2021, 2023-2024 Nick Charlton
+- Copyright (c) 2018 Nicolas Leger
 - Copyright (c) 2020 Brian Hawley
-- Copyright (c) 2020 David Rodríguez
+- Copyright (c) 2020, 2023-2024 David Rodríguez
 - Copyright (c) 2020 James Ebentier
+- Copyright (c) 2021 Geremia Taglialatela
+- Copyright (c) 2021 Marco Costa
 - Copyright (c) 2021, 2024 Nicolas Rodriguez
 - Copyright (c) 2022 André Arko
 - Copyright (c) 2022, 2024 Joe Sharp
 - Copyright (c) 2023 aymeric-ledorze
+- Copyright (c) 2023 Dmytro Shteflyuk
 - Copyright (c) 2023 Kyle Fazzari
+- Copyright (c) 2024 Joakim Antman
+- Copyright (c) 2024 Neil Carvalho
 - Copyright (c) 2024 Sebastian Cohnen
 - Copyright (c) 2024 Yevhenii Ponomarenko
+- Copyright (c) 2025 Annibelle Boling
 - Copyright (c) 2026 Bob McKinven
 - Copyright (c) 2026 Richard Kramer
