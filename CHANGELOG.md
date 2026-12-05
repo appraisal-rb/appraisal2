@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [3.2.8] - 2026-12-04
+
+- TAG: [v3.2.8][3.2.8t]
+- COVERAGE: 91.00% -- 940/1033 lines in 29 files
+- BRANCH COVERAGE: 79.07% -- 204/258 branches in 29 files
+- 43.78% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 24 project files since the last release:
   - code and tests (2)
   - dependencies (18)
@@ -30,14 +47,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
   convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
-
-### Deprecated
-
-### Removed
-
-### Fixed
-
-### Security
 
 ## [3.2.7] - 2026-12-04
 
@@ -750,7 +759,9 @@ Please file a bug if you notice a violation of semantic versioning.
   - code coverage tracked with Coveralls, QLTY.sh, and the kettle-soup-cover gem
   - other minor fixes and improvements
 
-[Unreleased]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.7...HEAD
+[Unreleased]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.8...HEAD
+[3.2.8]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.7...v3.2.8
+[3.2.8t]: https://github.com/appraisal-rb/appraisal2/releases/tag/v3.2.8
 [3.2.7]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.6...v3.2.7
 [3.2.7t]: https://github.com/appraisal-rb/appraisal2/releases/tag/v3.2.7
 [3.2.6]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.5...v3.2.6
