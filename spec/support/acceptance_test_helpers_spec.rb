@@ -81,6 +81,22 @@ RSpec.describe AcceptanceTestHelpers, :appraisal_fixture => false, :dummy_gems =
     end
   end
 
+  describe "#jruby_subprocess_opts" do
+    it "appends --dev to JRUBY_OPTS on JRuby without duplicating it" do
+      stub_const("RUBY_ENGINE", "jruby")
+
+      expect(send(:jruby_subprocess_opts, "-J-Xmx1280m")).to eq("-J-Xmx1280m --dev")
+      expect(send(:jruby_subprocess_opts, "-J-Xmx1280m --dev")).to eq("-J-Xmx1280m --dev")
+      expect(send(:jruby_subprocess_opts, nil)).to eq("--dev")
+    end
+
+    it "leaves JRUBY_OPTS unchanged on MRI" do
+      stub_const("RUBY_ENGINE", "ruby")
+
+      expect(send(:jruby_subprocess_opts, "-J-Xmx1280m")).to eq("-J-Xmx1280m")
+    end
+  end
+
   describe "#install_test_binstub_gem_path_prelude" do
     it "pins generated test binstubs to the harness-selected Bundler version" do
       FileUtils.mkdir_p(File.join(Dir.pwd, "tmp"))

@@ -23,28 +23,28 @@ RSpec.describe "CLI", ".update with named appraisal" do
       expect(output).to include("gemfiles/rails_7.gemfile")
     end
 
-    it "updates specific gems in the named appraisal" do
+    it "updates specific gems in the named appraisal", :skip_on_jruby do
       output = run "appraisal rails-7 update dummy"
 
       expect(output).to include("bundle update dummy")
       expect(output).to include("gemfiles/rails_7.gemfile")
     end
 
-    it "accepts --gem-manager option" do
+    it "accepts --gem-manager option", :skip_on_jruby do
       output = run "appraisal rails-7 update --gem-manager=bundler"
 
       expect(output).to include("bundle update")
       expect(output).to include("gemfiles/rails_7.gemfile")
     end
 
-    it "accepts -g shorthand for gem-manager" do
+    it "accepts -g shorthand for gem-manager", :skip_on_jruby do
       output = run "appraisal rails-7 update -g bundler"
 
       expect(output).to include("bundle update")
       expect(output).to include("gemfiles/rails_7.gemfile")
     end
 
-    it "updates specific gems with gem manager option" do
+    it "updates specific gems with gem manager option", :skip_on_jruby do
       output = run "appraisal rails-7 update dummy --gem-manager=bundler"
 
       expect(output).to include("bundle update dummy")

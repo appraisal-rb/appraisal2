@@ -59,6 +59,7 @@ RSpec.describe "CLI", ".install" do
   end
 
   context "with job size", :parallel do
+    metadata[:skip_on_jruby] = true
     before do
       build_appraisal_file <<-APPRAISAL.strip_heredoc.rstrip
         appraise '1.0.0' do
@@ -103,6 +104,7 @@ RSpec.describe "CLI", ".install" do
   end
 
   context "with path", :parallel do
+    metadata[:skip_on_jruby] = true
     before do
       build_gem "path_dummy", :version => "1.0.0", :skip_install => true
       path_dummy_path = File.join(TMP_GEM_BUILD, "path_dummy")

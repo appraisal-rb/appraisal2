@@ -543,6 +543,15 @@ module AcceptanceTestHelpers
     [process_env, argv]
   end
 
+  def jruby_subprocess_opts(current_opts = ENV["JRUBY_OPTS"])
+    return current_opts unless RUBY_ENGINE == "jruby"
+
+    tokens = current_opts.to_s.split
+    return current_opts if tokens.include?("--dev")
+
+    (tokens + ["--dev"]).join(" ")
+  end
+
   def run_test_command(command)
     outputs = []
     status = nil
@@ -553,6 +562,9 @@ module AcceptanceTestHelpers
         [ENV.to_h, Shellwords.split(part)]
       else
         command_part_with_test_bundler(part, version)
+      end
+      if RUBY_ENGINE == "jruby"
+        process_env = process_env.merge("JRUBY_OPTS" => jruby_subprocess_opts(process_env["JRUBY_OPTS"]))
       end
       output, status = Open3.capture2e(process_env, *argv)
       outputs.push(output)

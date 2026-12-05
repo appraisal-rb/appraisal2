@@ -22,6 +22,8 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+- Speed up JRuby acceptance specs by passing `--dev` in `JRUBY_OPTS` for short-lived child subprocesses and skipping redundant CLI flag-permutation acceptance examples on JRuby (retaining representative install/update paths).
+
 ### Deprecated
 
 ### Removed

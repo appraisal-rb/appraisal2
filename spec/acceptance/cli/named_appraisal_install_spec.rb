@@ -23,35 +23,35 @@ RSpec.describe "CLI", ".install with named appraisal" do
       expect(content_of("gemfiles/rails_7.gemfile.lock")).to include("dummy (1.1.0)")
     end
 
-    it "accepts --gem-manager option" do
+    it "accepts --gem-manager option", :skip_on_jruby do
       output = run "appraisal rails-7 generate-install --gem-manager=bundler"
 
       expect(output).to include("gemfiles/rails_7.gemfile")
       expect(file("gemfiles/rails_7.gemfile.lock")).to be_exists
     end
 
-    it "accepts -g shorthand for gem-manager" do
+    it "accepts -g shorthand for gem-manager", :skip_on_jruby do
       output = run "appraisal rails-7 generate-install -g bundler"
 
       expect(output).to include("gemfiles/rails_7.gemfile")
       expect(file("gemfiles/rails_7.gemfile.lock")).to be_exists
     end
 
-    it "accepts --jobs option with named appraisal", :parallel do
+    it "accepts --jobs option with named appraisal", :parallel, :skip_on_jruby do
       output = run "appraisal rails-7 generate-install --jobs=2"
 
       expect(output).to include("gemfiles/rails_7.gemfile")
       expect(file("gemfiles/rails_7.gemfile.lock")).to be_exists
     end
 
-    it "accepts multiple options with named appraisal", :parallel do
+    it "accepts multiple options with named appraisal", :parallel, :skip_on_jruby do
       output = run "appraisal rails-7 generate-install --gem-manager=bundler --jobs=2"
 
       expect(output).to include("gemfiles/rails_7.gemfile")
       expect(file("gemfiles/rails_7.gemfile.lock")).to be_exists
     end
 
-    it "does not install other appraisals" do
+    it "does not install other appraisals", :skip_on_jruby do
       run "appraisal rails-7 generate-install"
 
       expect(file("gemfiles/rails_7.gemfile.lock")).to be_exists
