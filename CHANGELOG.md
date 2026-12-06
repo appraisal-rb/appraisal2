@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [3.2.9] - 2026-12-06
+
+- TAG: [v3.2.9][3.2.9t]
+- COVERAGE: 91.00% -- 940/1033 lines in 29 files
+- BRANCH COVERAGE: 79.07% -- 204/258 branches in 29 files
+- 43.78% documented
+
+### Changed
+
 - Speed up JRuby acceptance specs by passing `--dev` in `JRUBY_OPTS` for short-lived child subprocesses and skipping redundant CLI flag-permutation acceptance examples on JRuby (retaining representative install/update paths).
 
 - [kc] kettle-jem/template: updated 45 project files since the last release:
@@ -33,15 +50,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
-### Removed
-
 ### Fixed
 
 - kettle-jem-template-20261204-003 - Replaced safe navigation (`spec&.version`) in `gemfiles/modular/style_local.gemfile` with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports `Lint/Syntax` errors on projects targeting Ruby < 2.3.
-
-### Security
 
 ## [3.2.8] - 2026-12-04
 
@@ -772,7 +783,9 @@ Please file a bug if you notice a violation of semantic versioning.
   - code coverage tracked with Coveralls, QLTY.sh, and the kettle-soup-cover gem
   - other minor fixes and improvements
 
-[Unreleased]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.8...HEAD
+[Unreleased]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.9...HEAD
+[3.2.9]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.8...v3.2.9
+[3.2.9t]: https://github.com/appraisal-rb/appraisal2/releases/tag/v3.2.9
 [3.2.8]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.7...v3.2.8
 [3.2.8t]: https://github.com/appraisal-rb/appraisal2/releases/tag/v3.2.8
 [3.2.7]: https://github.com/appraisal-rb/appraisal2/compare/v3.2.6...v3.2.7

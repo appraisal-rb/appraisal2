@@ -70,7 +70,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 and <a href="https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html">yes</a>, platform and engine support are part of the <a href="https://github.com/semver/semver/issues/716#issuecomment-869336139">public API</a>.<br>
 Please file a bug if you notice a violation of semantic versioning.</p>
 
-<h2 id="unreleased"><a href="https://github.com/appraisal-rb/appraisal2/compare/v3.2.8...HEAD">Unreleased</a></h2>
+<h2 id="unreleased"><a href="https://github.com/appraisal-rb/appraisal2/compare/v3.2.9...HEAD">Unreleased</a></h2>
 
 <h3 id="added">Added</h3>
 
@@ -84,6 +84,41 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 
 <h3 id="security">Security</h3>
 
+<h2 id="329---2026-12-06">
+<a href="https://github.com/appraisal-rb/appraisal2/compare/v3.2.8...v3.2.9">3.2.9</a> - 2026-12-06</h2>
+
+<ul>
+  <li>TAG: <a href="https://github.com/appraisal-rb/appraisal2/releases/tag/v3.2.9">v3.2.9</a>
+</li>
+  <li>COVERAGE: 91.00% – 940/1033 lines in 29 files</li>
+  <li>BRANCH COVERAGE: 79.07% – 204/258 branches in 29 files</li>
+  <li>43.78% documented</li>
+</ul>
+
+<h3 id="changed-1">Changed</h3>
+
+<ul>
+  <li>
+    <p>Speed up JRuby acceptance specs by passing <code>--dev</code> in <code>JRUBY_OPTS</code> for short-lived child subprocesses and skipping redundant CLI flag-permutation acceptance examples on JRuby (retaining representative install/update paths).</p>
+  </li>
+  <li>[kc] kettle-jem/template: updated 45 project files since the last release:
+    <ul>
+      <li>code and tests (2)</li>
+      <li>dependencies (20)</li>
+      <li>other (3)</li>
+      <li>workflows (20)</li>
+    </ul>
+  </li>
+  <li>kettle-jem-template-20261204-002 - Gated the <code>AGENTS.md</code> <code>autoload</code> loading<br>
+guidance on Ruby <code>&gt;= 3.2</code> (and single-threaded CLIs), recommending eager <code>require_relative</code> (<code>require</code> on <code>&lt; 1.9.2</code>) for multi-threaded <code>&lt; 3.2</code> or TruffleRuby libraries.</li>
+</ul>
+
+<h3 id="fixed-1">Fixed</h3>
+
+<ul>
+  <li>kettle-jem-template-20261204-003 - Replaced safe navigation (<code>spec&amp;.version</code>) in <code>gemfiles/modular/style_local.gemfile</code> with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports <code>Lint/Syntax</code> errors on projects targeting Ruby &lt; 2.3.</li>
+</ul>
+
 <h2 id="328---2026-12-04">
 <a href="https://github.com/appraisal-rb/appraisal2/compare/v3.2.7...v3.2.8">3.2.8</a> - 2026-12-04</h2>
 
@@ -95,7 +130,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>43.78% documented</li>
 </ul>
 
-<h3 id="changed-1">Changed</h3>
+<h3 id="changed-2">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 24 project files since the last release:
@@ -130,7 +165,7 @@ schedule, the last release, and <code>rake duel</code> compares local changes, w
 the benchmarks in <code>duel/</code>.</li>
 </ul>
 
-<h3 id="changed-2">Changed</h3>
+<h3 id="changed-3">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 99 project files since the last release:
@@ -175,7 +210,7 @@ Vulnerability Reporting.</li>
   <li>43.78% documented</li>
 </ul>
 
-<h3 id="changed-3">Changed</h3>
+<h3 id="changed-4">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 20 project files:
@@ -217,7 +252,7 @@ dependency doesn’t support one or more of this project’s declared<br>
 engine support needs.</li>
 </ul>
 
-<h3 id="changed-4">Changed</h3>
+<h3 id="changed-5">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 60 project files:
@@ -235,7 +270,7 @@ engine support needs.</li>
   </li>
 </ul>
 
-<h3 id="fixed-1">Fixed</h3>
+<h3 id="fixed-2">Fixed</h3>
 
 <ul>
   <li>
@@ -266,7 +301,7 @@ engine support needs.</li>
   <li>43.78% documented</li>
 </ul>
 
-<h3 id="changed-5">Changed</h3>
+<h3 id="changed-6">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 23 project files:
@@ -285,7 +320,7 @@ engine support needs.</li>
   </li>
 </ul>
 
-<h3 id="fixed-2">Fixed</h3>
+<h3 id="fixed-3">Fixed</h3>
 
 <ul>
   <li>
@@ -310,7 +345,7 @@ engine support needs.</li>
   <li>43.78% documented</li>
 </ul>
 
-<h3 id="changed-6">Changed</h3>
+<h3 id="changed-7">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 81 project files:
@@ -332,7 +367,7 @@ engine support needs.</li>
   <li>[kc] acceptance-shared-bundler-cache: Acceptance fixtures now reuse Bundler’s shared user cache while keeping project-specific Bundler state isolated, avoiding redundant compact-index downloads in parallel runs.</li>
 </ul>
 
-<h3 id="fixed-3">Fixed</h3>
+<h3 id="fixed-4">Fixed</h3>
 
 <ul>
   <li>
@@ -357,7 +392,7 @@ engine support needs.</li>
   <li>43.78% documented</li>
 </ul>
 
-<h3 id="fixed-4">Fixed</h3>
+<h3 id="fixed-5">Fixed</h3>
 
 <ul>
   <li>Exclude Bundler acceptance fixtures from the experimental TruffleRuby 22.3 workflow because that runtime crashes while parsing fixture Gemfiles.</li>
@@ -389,7 +424,7 @@ project’s RubyForum tag as <code>mailing_list_uri</code>, and support docs lin
 tagged RubyForum community alongside Discord.</li>
 </ul>
 
-<h3 id="changed-7">Changed</h3>
+<h3 id="changed-8">Changed</h3>
 
 <ul>
   <li>
@@ -408,7 +443,7 @@ installing the main Gemfile bundle.</li>
 use ClickGems instead of BestGems.</li>
 </ul>
 
-<h3 id="fixed-5">Fixed</h3>
+<h3 id="fixed-6">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260720-003 - StructuredMerge Git diff driver config now<br>
@@ -504,7 +539,7 @@ parallelism defaults to 2 workers; use <code>-n 1</code> to run serially. Bundle
 than 2.1 falls back to serial processing.</li>
 </ul>
 
-<h3 id="changed-8">Changed</h3>
+<h3 id="changed-9">Changed</h3>
 
 <ul>
   <li>Full dependency updates now run <code>bundle update --all</code> to avoid Bundler’s<br>
@@ -522,7 +557,7 @@ for their generate and install/update phases.</p>
 repository-only files by default to reduce downstream distro packaging churn.</li>
 </ul>
 
-<h3 id="fixed-6">Fixed</h3>
+<h3 id="fixed-7">Fixed</h3>
 
 <ul>
   <li>Appraisal command execution now checks whether the <code>bundle</code> executable can<br>
@@ -550,7 +585,7 @@ branches unless the branch targets <code>jruby/</code>, <code>truffleruby/</code
   <li>42.25% documented</li>
 </ul>
 
-<h3 id="changed-9">Changed</h3>
+<h3 id="changed-10">Changed</h3>
 
 <ul>
   <li>Clarified README Bundler path caching guidance and removed hard paragraph<br>
@@ -563,7 +598,7 @@ wraps from prose.</li>
   <li>Removed unused legacy root and fixture Gemfiles for Ruby 1.8, 2.0, and 2.1.</li>
 </ul>
 
-<h3 id="fixed-7">Fixed</h3>
+<h3 id="fixed-8">Fixed</h3>
 
 <ul>
   <li>Re-normalized templated Gemfiles to Ruby 1.8-compatible syntax after<br>
@@ -594,13 +629,13 @@ run a serial Bundler install to avoid legacy fallback index failures.</p>
   <li>Added support for JRuby 10.1 and TruffleRuby 34.0.</li>
 </ul>
 
-<h3 id="changed-10">Changed</h3>
+<h3 id="changed-11">Changed</h3>
 
 <ul>
   <li>Retemplated project metadata and CI/development automation with <code>kettle-jem</code> v7.0.0.</li>
 </ul>
 
-<h3 id="fixed-8">Fixed</h3>
+<h3 id="fixed-9">Fixed</h3>
 
 <ul>
   <li>Updated local GemMine fixture workspace path wiring to use the migrated<br>
@@ -626,7 +661,7 @@ run a serial Bundler install to avoid legacy fallback index failures.</p>
 specs that need temporary throwaway gems.</li>
 </ul>
 
-<h3 id="fixed-9">Fixed</h3>
+<h3 id="fixed-10">Fixed</h3>
 
 <ul>
   <li>Cleaned up per-process scaffold roots after acceptance spec runs so generated<br>
@@ -681,7 +716,7 @@ workflows that need to regenerate Appraisal gemfiles before resolving them.</li>
 <code>generate-update</code>.</li>
 </ul>
 
-<h3 id="changed-11">Changed</h3>
+<h3 id="changed-12">Changed</h3>
 
 <ul>
   <li>Changed <code>install</code> and <code>update</code> to resolve existing Appraisal gemfiles without<br>
@@ -707,7 +742,7 @@ generation commands, and generated gemfile transform hooks in the README.</li>
   <li>42.69% documented</li>
 </ul>
 
-<h3 id="changed-12">Changed</h3>
+<h3 id="changed-13">Changed</h3>
 
 <ul>
   <li>Raised the <code>version_gem</code> runtime dependency floor to <code>version_gem</code> &gt;= 1.1.10.</li>
@@ -726,7 +761,7 @@ generation commands, and generated gemfile transform hooks in the README.</li>
   <li>42.69% documented</li>
 </ul>
 
-<h3 id="fixed-10">Fixed</h3>
+<h3 id="fixed-11">Fixed</h3>
 
 <ul>
   <li>Fixed generated project metadata and README links to use the <code>appraisal-rb</code><br>
@@ -760,7 +795,7 @@ per-engine/per-version Ruby workflows.</li>
 contributor/operator guides.</li>
 </ul>
 
-<h3 id="changed-13">Changed</h3>
+<h3 id="changed-14">Changed</h3>
 
 <ul>
   <li>Refreshed project automation and CI templates with the current <code>kettle-jem</code><br>
@@ -795,7 +830,7 @@ workflow set.</p>
 generated <code>dep-heads</code> appraisal workflow.</li>
 </ul>
 
-<h3 id="fixed-11">Fixed</h3>
+<h3 id="fixed-12">Fixed</h3>
 
 <ul>
   <li>
@@ -852,7 +887,7 @@ is active.</li>
   </li>
 </ul>
 
-<h3 id="fixed-12">Fixed</h3>
+<h3 id="fixed-13">Fixed</h3>
 
 <ul>
   <li>Restore bundler’s automatic version switching for modern bundler versions (2.2+)
@@ -898,7 +933,7 @@ is active.</li>
   <li>Documentation of <code>BUNDLE_PATH</code> for caching gems</li>
 </ul>
 
-<h3 id="fixed-13">Fixed</h3>
+<h3 id="fixed-14">Fixed</h3>
 
 <ul>
   <li>Restore support for <code>BUNDLE_PATH</code> environment variable which regressed in  <code>v3.0.3</code>
@@ -920,7 +955,7 @@ is active.</li>
   <li>43.03% documented</li>
 </ul>
 
-<h3 id="changed-14">Changed</h3>
+<h3 id="changed-15">Changed</h3>
 
 <ul>
   <li>Documentation cleanup</li>
@@ -945,7 +980,7 @@ is active.</li>
   <li>Shared RSpec contexts for mocking gem managers (<code>BundlerAdapter</code> and <code>OreAdapter</code>) to facilitate faster unit testing</li>
 </ul>
 
-<h3 id="changed-15">Changed</h3>
+<h3 id="changed-16">Changed</h3>
 
 <ul>
   <li>Improved documentation for using <code>install</code> and <code>update</code> commands with named appraisals and options</li>
@@ -957,7 +992,7 @@ is active.</li>
   <li>Significantly optimized unit tests in <code>cli_spec.rb</code> and <code>appraisal_spec.rb</code> by using gem manager mocks, reducing execution time from seconds to milliseconds</li>
 </ul>
 
-<h3 id="fixed-14">Fixed</h3>
+<h3 id="fixed-15">Fixed</h3>
 
 <ul>
   <li>Removed <code>Dir.chdir</code> into <code>gemfiles/</code> directory before running <code>ore</code> commands.</li>
@@ -1061,7 +1096,7 @@ is active.</li>
   <li>CLI configs for RuboCop, RubyGems, YARD, and JRuby (for local development only)</li>
 </ul>
 
-<h3 id="changed-16">Changed</h3>
+<h3 id="changed-17">Changed</h3>
 
 <ul>
   <li>Improved test isolation for acceptance tests to prevent modification of parent project’s Gemfile.lock
@@ -1079,7 +1114,7 @@ is active.</li>
   <li>YARD CLI config switch from custom Kramdown support to yard-fence</li>
 </ul>
 
-<h3 id="fixed-15">Fixed</h3>
+<h3 id="fixed-16">Fixed</h3>
 
 <ul>
   <li>Fixed <code>BundlerAdapter#install</code> not passing <code>gemfile_path</code> to <code>Command.new</code>, which caused bundler to potentially write to the wrong Gemfile.lock when <code>Bundler.with_original_env</code> reset the environment</li>
