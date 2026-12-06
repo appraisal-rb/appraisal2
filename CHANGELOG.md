@@ -24,9 +24,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Speed up JRuby acceptance specs by passing `--dev` in `JRUBY_OPTS` for short-lived child subprocesses and skipping redundant CLI flag-permutation acceptance examples on JRuby (retaining representative install/update paths).
 
-- [kc] kettle-jem/template: updated 44 project files since the last release:
+- [kc] kettle-jem/template: updated 45 project files since the last release:
   - code and tests (2)
-  - dependencies (19)
+  - dependencies (20)
   - other (3)
   - workflows (20)
 
