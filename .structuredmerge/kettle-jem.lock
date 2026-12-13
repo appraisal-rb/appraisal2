@@ -8,8 +8,18 @@ template_state:
     last_entry_date: '2026-12-12'
   maintenance_changelog:
     kettle-jem/template:
+    - ".github/COPILOT_INSTRUCTIONS.md"
     - ".github/copilot_instructions.md"
+    - ".github/workflows/perf-comment.yml"
+    - ".github/workflows/perf.yml"
+    - ".github/workflows/platforms.yml"
+    - ".yardopts"
+    - AGENTS.md
+    - CONTRIBUTING.md
+    - FUNDING.md
     - Gemfile
+    - README.md
+    - Rakefile
     - appraisal2.gemspec
     - gemfiles/modular/benchmark/vHEAD.gemfile
     - gemfiles/modular/changelog.gemfile
